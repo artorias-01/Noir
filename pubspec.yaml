@@ -1,0 +1,35 @@
+name: habit_tracker
+description: A habit tracker app
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.2.2      # saves your habits locally on device
+  flutter_local_notifications: ^17.0.0  # for reminders
+  cupertino_icons: ^1.0.6
+  timezone: ^0.9.4
+  flutter_timezone: ^5.0.2
+  table_calendar: ^3.2.0
+  confetti: ^0.8.0
+  google_fonts: ^8.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/noir(app).png"
+  # This makes the icon fit perfectly on Android's round icons
+  adaptive_icon_background: "#121212" 
+  adaptive_icon_foreground: "assets/noir(app).png"
